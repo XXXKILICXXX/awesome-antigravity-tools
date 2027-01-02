@@ -42,6 +42,7 @@ Model Context Protocol servers that plug directly into Antigravity, Claude Deskt
 - [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Inspect DOM, console logs, network requests, and performance traces directly from your agent.
 - [Supabase MCP](https://github.com/supabase-community/supabase-mcp) — Manage Postgres schemas, migrations, logs, and Edge Functions from AI IDEs.
 - [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) — Lightweight Windows desktop automation MCP built on native UI Automation.
+- [Altworthy](https://github.com/robertkeus/altworthy-mcp) — Compare up to four alternatives to a Big Tech service by price, license and ownership.
 
 ---
 
